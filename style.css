@@ -1,0 +1,222 @@
+/* --- RESET & DASAR --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #081b29;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* --- NAVBAR STYLING --- */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 10%;
+    background: rgba(8, 27, 41, 0.85); /* Semi-transparan */
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 25px;
+    color: white;
+    font-weight: 600;
+}
+
+.navbar a {
+    font-size: 18px;
+    color: white;
+    font-weight: 500;
+    margin-left: 35px;
+    transition: .3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: #00eeff;
+}
+
+/* --- SECTION GENERAL SETTINGS --- */
+section {
+    min-height: 100vh;
+    padding: 100px 10% 80px; /* Padding atas agar tidak tertutup navbar */
+    scroll-margin-top: 70px;
+}
+
+/* --- HOME SECTION --- */
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.home-content {
+    max-width: 600px;
+}
+
+.home-content h3 { font-size: 32px; font-weight: 700; }
+.home-content h1 { font-size: 56px; font-weight: 700; margin: -5px 0; }
+.home-content h3 span { color: #00eeff; }
+.home-content p { font-size: 16px; margin: 20px 0 30px; line-height: 1.6; color: #ededed; }
+
+.home-img img {
+    width: 25vw;
+    max-width: 320px;
+    min-width: 200px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 8px solid #00eeff;
+    box-shadow: 0 0 50px #00eeff;
+    transition: 0.5s ease;
+}
+
+.home-img img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 70px #00eeff;
+}
+
+/* --- TOMBOL & SOSMED --- */
+.social-media { margin-bottom: 30px; }
+.social-media a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    border: 2px solid #00eeff;
+    border-radius: 50%;
+    font-size: 22px;
+    color: #00eeff;
+    margin-right: 15px;
+    transition: 0.5s;
+}
+
+.social-media a:hover {
+    background: #00eeff;
+    color: #081b29;
+    box-shadow: 0 0 20px #00eeff;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background: #00eeff;
+    border-radius: 40px;
+    color: #081b29;
+    font-weight: 600;
+    box-shadow: 0 0 20px #00eeff;
+    transition: 0.3s;
+}
+
+.btn:hover { box-shadow: none; }
+
+/* --- TITLES --- */
+.heading, .sub-heading, .kegiatan-organisasi-title {
+    font-size: 48px;
+    margin-bottom: 80px;
+    position: relative;
+    display: inline-block;
+}
+
+.heading span, .kegiatan-organisasi-title span { color: #00eeff; }
+
+.heading::after, .sub-heading::after, .kegiatan-organisasi-title::after {
+    content: '';
+    position: absolute;
+    width: 120%;
+    height: 5px;
+    background: #32ff95;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 5px;
+    box-shadow: 0 0 10px #32ff95;
+}
+
+/* --- ABOUT & SKILL --- */
+.about-content {
+    background: #112e42;
+    text-align: center;
+}
+
+.about-description { font-size: 1.2rem; line-height: 1.8; margin-bottom: 80px; }
+
+.skill-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.skill-item {
+    background: #081b29;
+    padding: 25px;
+    border-radius: 20px;
+    border: 2px solid #32ff95;
+    transition: 0.3s;
+    min-width: 130px;
+}
+
+.skill-item:hover { transform: translateY(-10px); box-shadow: 0 0 20px #32ff95; }
+.skill-item i { font-size: 50px; color: #32ff95; display: block; margin-bottom: 10px; }
+
+/* --- ORGANISASI / PORTFOLIO --- */
+.organization-section {
+    background: #081b29;
+    text-align: center;
+}
+
+.org-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.org-card {
+    background: #112e42;
+    border: 2px solid #32ff95;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.4s ease;
+}
+
+.org-img { width: 100%; height: 220px; overflow: hidden; border-bottom: 2px solid #32ff95; }
+.org-img img { width: 100%; height: 100%; object-fit: cover; transition: 0.5s ease; }
+.org-card:hover .org-img img { transform: scale(1.1); }
+
+.org-info { padding: 20px; text-align: left; }
+.org-info h3 { color: #00eeff; font-size: 1.4rem; margin-bottom: 10px; }
+.org-info p { color: #ededed; font-size: 0.95rem; line-height: 1.6; }
+
+/* --- RESPONSIF --- */
+@media (max-width: 991px) {
+    .header { padding: 20px 5%; }
+    .home { flex-direction: column-reverse; text-align: center; }
+    .home-content h1 { font-size: 45px; }
+}
+
+@media (max-width: 768px) {
+    .navbar { display: none; } /* Sembunyikan menu teks di HP, nanti bisa pakai icon hamburger */
+    .heading, .sub-heading, .kegiatan-organisasi-title { font-size: 32px; }
+    .org-container { grid-template-columns: 1fr; }
+}
